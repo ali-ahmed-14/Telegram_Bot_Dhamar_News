@@ -1,0 +1,9 @@
+{
+  "api_id": 12345678,
+  "api_hash": "YOUR_TELEGRAM_API_HASH_HERE",
+  "source_channels": [
+    "almasirah2",
+    "Mukhtarat21"
+  ],
+  "target_channel": "dhamarnews0"
+}

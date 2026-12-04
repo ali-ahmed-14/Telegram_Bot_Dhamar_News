@@ -1,0 +1,21 @@
+# Sensitive configuration & Telegram sessions
+config.json
+*.session
+*.session-journal
+
+# Logs
+*.log
+*.log.old
+
+# PyInstaller build artifacts & binaries
+build/
+dist/
+*.exe
+
+# Python cache & temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+tempCodeRunnerFile.py
